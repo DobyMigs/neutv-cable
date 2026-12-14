@@ -1,5 +1,5 @@
 # NeuTV Cable
-Philippine and international IPTV list maintained from various sources. Active channels as of 11/21/2026
+Philippine and international IPTV list maintained from various sources. Active channels as of 12/14/2026
 ```
 Kapatid Channel
 One PH
@@ -40,6 +40,7 @@ Metro Channel
 Asian Food Network
 TLC
 Travel Channel
+Disney XD (East)
 Nickelodeon
 Aniplus
 Animax
@@ -58,6 +59,8 @@ Lotus Macau
 AXN HD
 Hits Now
 Lifetime
+Freeform (East)
+Fxx (East)
 Crime & Investigation
 CNN
 CNBC Asia
@@ -65,7 +68,7 @@ Bloomberg Asia
 Al Jazeera
 BBC News
 DW News
-Animal Show
+Animal Planet
 Discovery Channel
 Discovery Asia
 Knowledge Channel
