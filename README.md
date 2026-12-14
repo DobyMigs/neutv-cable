@@ -40,7 +40,6 @@ Metro Channel
 Asian Food Network
 TLC
 Travel Channel
-Disney XD (East)
 Nickelodeon
 Aniplus
 Animax
