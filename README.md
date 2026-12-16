@@ -1,5 +1,5 @@
 # NeuTV Cable
-Philippine and international IPTV list maintained from various sources. Active channels as of 12/14/2026
+Philippine and international IPTV list maintained from various sources. Active channels as of 12/16/2026
 ```
 Kapatid Channel
 One PH
@@ -15,7 +15,9 @@ RPTV
 IBC 13
 Aliw Channel
 NET 25
+ANC
 DZRH TV
+DZMM Teleradyo
 ALLTV
 A2Z
 Solarflix
@@ -58,8 +60,6 @@ Lotus Macau
 AXN HD
 Hits Now
 Lifetime
-Freeform (East)
-Fxx (East)
 Crime & Investigation
 CNN
 CNBC Asia
