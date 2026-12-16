@@ -52,6 +52,7 @@ DreamWorks Tagalog
 Nick Jr
 Cartoonito
 tvN Movies
+Solar Sports
 PBA Rush HD
 One Sports Plus HD
 Tap Sports
@@ -67,7 +68,6 @@ Bloomberg Asia
 Al Jazeera
 BBC News
 DW News
-Animal Planet
 Discovery Channel
 Discovery Asia
 Knowledge Channel
