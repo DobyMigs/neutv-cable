@@ -75,6 +75,7 @@ Global Trekker
 MYX Philippines
 Arirang
 NHK World Japan
+NHK Premium
 France24
 ABC Australia
 CCTV4
