@@ -1,5 +1,5 @@
 # NeuTV Cable
-Philippine and international IPTV list maintained from various sources. Active channels as of 12/16/2026
+Philippine and international IPTV list maintained from various sources. Active channels as of 12/19/2026
 ```
 Kapatid Channel
 One PH
@@ -20,24 +20,27 @@ DZRH TV
 DZMM Teleradyo
 ALLTV
 A2Z
-Solarflix
-Celestial Classic Movies
+Celestial Clasic Movies
 Celestial Movies Pinoy
+Celestial Movies HD
 PBO
 Viva Cinema
 Cinemo!
 Jeepney TV
 Cinema One
 TMC
-Hits Movies
+Hits Movies HD
 THRILL
 Tap Movies
 Tap Action Flix
 Studio Universal
 HBO
-HBO Family
 Cinemax
+Astro Showtime
+Astro FAM Time
+Astro Showcase
 Warner TV
+Tap TV
 Metro Channel
 Asian Food Network
 TLC
@@ -49,19 +52,21 @@ Cartoon Network
 Moonbug Kids
 DreamWorks HD
 DreamWorks Tagalog
-Nick Jr
+Nick Jr.
 Cartoonito
 tvN Movies
-Solar Sports
+SolarSports
 PBA Rush HD
 One Sports Plus HD
 Tap Sports
 Rock Entertainment
+ROCK X Stream
 Lotus Macau
 AXN HD
-Hits Now
+HITS Now
 Lifetime
-Crime & Investigation
+Crime + Investigation
+Tap Edge
 CNN
 CNBC Asia
 Bloomberg Asia
@@ -70,34 +75,36 @@ BBC News
 DW News
 Discovery Channel
 Discovery Asia
+Love Nature
 Knowledge Channel
 Global Trekker
 MYX Philippines
+Stingray Karaoke
 Arirang
 NHK World Japan
-NHK Premium
+NHK World Premium
 France24
 ABC Australia
 CCTV4
 CGTN
 TV5 Monde
-K+
 KBS World
-INC TV
+INCTV
 EWTN Asia-Pacific
-BBC Lifestyle
+BBC LIFESTYLE
 UNTV
 Light TV
 SMNI Channel
 TV Maria
 Fashion TV
-Kix HD
+KIX
 Hits
 Food Network
 History HD
 BBC Earth
 HGTV
-TVN Premier
+K+
+tvN HD
 UAAP Varsity Channel
 NBA TV
 Premier Sports
